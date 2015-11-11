@@ -1,1 +1,1 @@
-Welcome to the CppCoreGuidelines wiki!
+단어, 어휘 정리
