@@ -1,1 +1,1 @@
-단어, 어휘 정리
+[단어, 어휘 정리](https://github.com/CppKorea/CppCoreGuidelines/wiki/%EB%8B%A8%EC%96%B4,-%EC%96%B4%ED%9C%98-%EC%A0%95%EB%A6%AC)
